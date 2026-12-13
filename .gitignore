@@ -1,0 +1,43 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database and biometric records
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Private recognition assets and training data
+private_models/
+*.npz
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.weights
+*.keras
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.csv
+*.jsonl
+data/
+datasets/
+embeddings/
+
+# Personal images and runtime captures
+static/profile_pics/
+static/captured_images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Local configuration
+.env
